@@ -1,0 +1,118 @@
+body{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    background-color:#ecf6ff;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    gap: 10%;
+    height: 100vh;
+    padding: 40px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 0px 0px 60px;
+}
+.navMenu{
+    display: flex;
+    gap: 70px;
+}
+.navLogo{
+    font-size: 28px;
+    color: #42a5a0;
+    font-weight: bold;
+}
+.main{
+    display: flex;
+    width: 100%;
+}
+.firstElement{
+    flex: 3;
+    padding: 5%;
+}
+.twoTitles{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 26px;
+    font-weight: bolder;
+}
+.firstTitle{
+    color: black;
+}
+.secondTitle{
+    color: #14beb1;
+}
+.deuxBoutons{
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+}
+.firstButton{
+    background-color: #17b8a8;
+    border: 1px solid #17b8a8;
+    height: 40px;
+    width: 25%;
+    color: white;
+    border-radius: 10px;
+    height: 50px;
+}
+.secondButton{
+    background-color: none;
+    border: 2px solid #66938c;
+    height: 40px;
+    width: 30%;
+    color: #66938c;
+    border-radius: 10px;
+    height: 50px;
+}
+.secondElement{
+    flex: 2;
+    padding: 2.5%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 30px;
+}
+.imgBottom{
+    flex:7;
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 20px;
+-webkit-box-shadow: 1px 2px 5px 2px #dff4eb;
+box-shadow: 2px 2px 5px 20px #dff4eb;}
+.lastElement{
+    flex:3;
+}
+.thirdTitle{
+    font-size: 24px;
+}
+.firsth3{
+    font-weight: lighter;
+    color: grey;
+}
+.secondh3{
+    font-weight: light;
+    color: grey;
+    font-size: 18px;
+}
+a{
+    text-decoration: none;
+    color:#7f8992;
+    font-weight: bold;
+}
+.cart{
+    background-color: #1eb5a4;
+    height: 30px;
+    width: 80px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+}
